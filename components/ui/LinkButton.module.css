@@ -1,0 +1,76 @@
+/* ----- 기본 ----- */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.button:hover {
+  text-decoration: none;
+}
+
+/* ----- 크기 ----- */
+
+.md {
+  height: 40px;
+  padding: 0 18px;
+  font-size: 15px;
+}
+
+.sm {
+  height: 32px;
+  padding: 0 12px;
+  font-size: 13px;
+}
+
+/* ----- 종류 ----- */
+
+.primary {
+  background-color: var(--button-bg);
+  border: 1px solid var(--button-bg);
+  color: var(--button-text);
+}
+
+.primary:hover {
+  background-color: var(--button-hover);
+  border-color: var(--button-hover);
+  color: var(--button-text);
+}
+
+.secondary {
+  background-color: transparent;
+  border: 1px solid var(--accent-strong);
+  color: var(--accent-strong);
+}
+
+.secondary:hover {
+  background-color: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+/* ----- 비활성 ----- */
+
+.disabled,
+.disabled:hover {
+  background-color: var(--disabled-bg);
+  border-color: var(--disabled-bg);
+  color: var(--disabled-text);
+  cursor: not-allowed;
+}
+
+/* ----- 화면 낭독기 전용 ----- */
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

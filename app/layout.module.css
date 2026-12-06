@@ -1,0 +1,31 @@
+/* ----- 전체 틀 ----- */
+
+.shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ----- 본문 ----- */
+
+.main {
+  flex: 1;
+  min-width: 0;
+}
+
+.content {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: var(--space-xl) var(--space-lg);
+}
+
+/* ----- 모바일 ----- */
+
+@media (max-width: 900px) {
+  .shell {
+    flex-direction: column;
+  }
+
+  .content {
+    padding: var(--space-lg) var(--space-md);
+  }
+}

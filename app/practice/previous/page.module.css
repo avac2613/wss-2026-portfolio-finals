@@ -1,0 +1,16 @@
+/* ----- 이어보기 ----- */
+
+.next {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding: 20px 24px;
+  border-radius: var(--radius-lg);
+  background-color: var(--accent-soft);
+}
+
+.nextText {
+  font-weight: 500;
+}

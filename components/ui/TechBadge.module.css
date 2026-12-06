@@ -1,0 +1,31 @@
+/* ----- 배지 ----- */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  height: 26px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.accent {
+  background-color: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+.point {
+  background-color: var(--point-soft);
+  color: var(--point-text);
+}
+
+/* ----- 목록 ----- */
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}

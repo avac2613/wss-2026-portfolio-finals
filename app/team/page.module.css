@@ -1,0 +1,80 @@
+/* ----- 페이지 틀 ----- */
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+/* ----- 머리말 ----- */
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.title {
+  font-size: clamp(32px, 5vw, 44px);
+  letter-spacing: -0.01em;
+}
+
+.intro {
+  max-width: 640px;
+  font-size: 17px;
+  color: var(--text-muted);
+}
+
+/* ----- 팀원 카드 ----- */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* ----- 팀 프로젝트 ----- */
+
+.project {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding: 28px;
+  border-radius: var(--radius-lg);
+  background-color: var(--accent-soft);
+}
+
+.projectText {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 560px;
+}
+
+.projectPeriod {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+.projectTitle {
+  font-size: 26px;
+}
+
+.projectDesc,
+.projectRole {
+  font-size: 15px;
+}
+
+.projectLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.membersTitle {
+  margin-bottom: calc(var(--space-lg) * -1);
+  font-size: 22px;
+}

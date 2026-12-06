@@ -1,0 +1,161 @@
+/* ----- 타임라인 ----- */
+
+.timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 18px;
+  bottom: 18px;
+  left: 17px;
+  width: 2px;
+  background-color: var(--accent-soft);
+}
+
+.item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 36px 1fr;
+  gap: 20px;
+}
+
+.marker {
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--point-soft);
+  border: 2px solid var(--point);
+  color: var(--point-text);
+  font-weight: 700;
+}
+
+.current .marker {
+  background-color: var(--button-bg);
+  border-color: var(--button-bg);
+  color: var(--button-text);
+}
+
+/* ----- 카드 ----- */
+
+.card {
+  display: grid;
+  grid-template-columns: minmax(0, 360px) 1fr;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+}
+
+.current .card {
+  border-color: var(--accent-strong);
+}
+
+.frame {
+  padding: var(--space-md);
+  background-color: var(--surface-alt);
+}
+
+.imageWrap {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+}
+
+.image {
+  object-fit: cover;
+  object-position: top;
+}
+
+.placeholder,
+.here {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  aspect-ratio: 16 / 10;
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.placeholder {
+  border: 1px dashed var(--border);
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.here {
+  background-color: var(--accent-soft);
+}
+
+.hereTitle {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+.hereDesc {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* ----- 설명 ----- */
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px 24px;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.generation {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+.period {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.title {
+  font-size: 22px;
+}
+
+.description {
+  font-size: 15px;
+  color: var(--text-muted);
+}
+
+.actions {
+  margin-top: 4px;
+}
+
+/* ----- 모바일 ----- */
+
+@media (max-width: 760px) {
+  .card {
+    grid-template-columns: 1fr;
+  }
+}

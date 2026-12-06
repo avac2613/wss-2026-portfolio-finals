@@ -1,0 +1,259 @@
+/* ----- 안내 ----- */
+
+.notice {
+  align-self: flex-start;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  background-color: var(--point-soft);
+  color: var(--point-text);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ----- 취약점 카드 ----- */
+
+.vulnList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.vuln {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding: 24px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+}
+
+.vulnHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.vulnNumber {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.vulnName {
+  font-size: 22px;
+}
+
+.owaspBadge {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background-color: var(--accent-soft);
+  color: var(--accent-strong);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.week {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.vulnBody {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-md);
+}
+
+.phase {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  font-size: 15px;
+}
+
+.before {
+  background-color: var(--accent-soft);
+}
+
+.after {
+  background-color: var(--point-soft);
+}
+
+.phaseTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+.after .phaseTitle {
+  color: var(--point-text);
+}
+
+.phaseTitle:not(:first-child) {
+  margin-top: 6px;
+}
+
+.fileRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+.file {
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  background-color: var(--surface);
+  font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+/* ----- 직접 해보기 ----- */
+
+.tryFrame {
+  padding: 24px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+}
+
+/* ----- Top 10 ----- */
+
+.topGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.topItem {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+}
+
+.topHead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.topCode {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+.newBadge {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background-color: var(--point-soft);
+  color: var(--point-text);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.topName {
+  font-weight: 700;
+}
+
+.topEn {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.topRelated {
+  margin-top: 6px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--border);
+  font-size: 13px;
+}
+
+/* ----- 점검 지도 ----- */
+
+.tableWrap {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+}
+
+.table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  background-color: var(--surface);
+  font-size: 15px;
+}
+
+.table th,
+.table td {
+  padding: 12px 16px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border);
+}
+
+.table tbody tr:last-child th,
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table thead th {
+  background-color: var(--surface-alt);
+  font-size: 14px;
+}
+
+.table tbody th {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.done {
+  color: var(--accent-strong);
+  font-weight: 500;
+}
+
+.category {
+  white-space: nowrap;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+/* ----- 배운 원칙 ----- */
+
+.principles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: var(--space-md);
+}
+
+.principle {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+}
+
+.principleTitle {
+  font-size: 18px;
+}

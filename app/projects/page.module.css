@@ -1,0 +1,165 @@
+/* ----- 전체 ----- */
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+/* ----- 머리말 ----- */
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.course {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--accent-strong);
+}
+
+.semester {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: var(--radius-sm);
+  background-color: var(--point-soft);
+  color: var(--point-text);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.title {
+  font-size: clamp(32px, 5vw, 48px);
+  letter-spacing: -0.01em;
+}
+
+.summary {
+  max-width: 640px;
+  font-size: 18px;
+  color: var(--text-muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+
+/* ----- 대표 화면 ----- */
+
+.frame {
+  padding: 20px;
+  border-radius: var(--radius-lg);
+  background-color: var(--surface-alt);
+  border: 1px solid var(--border);
+}
+
+.imageWrap {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+}
+
+.image {
+  object-fit: cover;
+  object-position: top;
+}
+
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--border);
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+/* ----- 구역 공통 ----- */
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sectionTitle {
+  font-size: 22px;
+  padding-bottom: var(--space-sm);
+  border-bottom: 1px solid var(--border);
+}
+
+.description {
+  max-width: 720px;
+  font-size: 16px;
+}
+
+/* ----- 구현한 기능 ----- */
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--space-md);
+}
+
+.feature {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
+  padding: 20px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  color: var(--text);
+  transition: border-color 0.15s ease;
+}
+
+.feature:hover {
+  border-color: var(--accent-strong);
+  text-decoration: none;
+}
+
+.featureNumber {
+  align-self: flex-start;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  background-color: var(--point-soft);
+  color: var(--point-text);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.featureTitle {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.featureSummary {
+  flex: 1;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.more {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--accent-strong);
+}
+
+.feature:hover .more {
+  text-decoration: underline;
+}

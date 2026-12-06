@@ -1,0 +1,256 @@
+/* ----- 시간표 ----- */
+
+.timetable {
+  display: grid;
+  grid-template-columns: 48px repeat(5, minmax(96px, 1fr));
+  grid-template-rows: 44px repeat(7, 44px);
+  min-width: 540px;
+  border: 1px solid var(--accent-strong);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  font-size: 13px;
+}
+
+.headCell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  font-weight: 700;
+  border-right: 1px solid var(--accent-soft);
+}
+
+.corner {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.timeCell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.emptyCell {
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.course {
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  text-align: center;
+  font-weight: 700;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.tonePink {
+  background-color: var(--point-soft);
+}
+
+.toneYellow {
+  background-color: var(--accent-soft);
+}
+
+.tonePeach {
+  background-color: var(--surface-alt);
+}
+
+/* ----- 카페 메뉴판 ----- */
+
+.menuBoard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.menuName {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--accent-strong);
+}
+
+.menuColumns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: var(--space-md);
+}
+
+.menuGroup {
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  background-color: var(--point-soft);
+}
+
+.menuCategory {
+  margin-bottom: var(--space-sm);
+  font-size: 17px;
+  color: var(--point-text);
+}
+
+.menuItems {
+  display: flex;
+  flex-direction: column;
+}
+
+.menuItem {
+  padding: 6px 0;
+  font-size: 14px;
+  border-bottom: 1px dashed var(--border);
+}
+
+.menuItem:last-child {
+  border-bottom: none;
+}
+
+/* ----- 공통 폼 ----- */
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background-color: var(--bg);
+}
+
+.panelTitle {
+  font-size: 18px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+}
+
+.input {
+  height: 36px;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background-color: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.input:focus {
+  border-color: var(--accent-strong);
+  outline: none;
+}
+
+.submit {
+  align-self: flex-start;
+  height: 36px;
+  padding: 0 18px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.message {
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+}
+
+.messageError {
+  border: 1px solid var(--accent-strong);
+  background-color: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+.messageSuccess {
+  background-color: var(--point-soft);
+  color: var(--point-text);
+}
+
+/* ----- 로그인 ----- */
+
+.loginWrap {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-md);
+}
+
+/* ----- 입력 폼 & 볼륨 ----- */
+
+.inputForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.buttonRow {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.plainButton {
+  height: 32px;
+  padding: 0 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background-color: var(--surface-alt);
+  color: var(--text);
+  font-size: 14px;
+}
+
+.plainButton:hover {
+  border-color: var(--accent-strong);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+}
+
+.color {
+  width: 44px;
+  height: 32px;
+  padding: 2px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background-color: var(--surface);
+}
+
+.file {
+  font-size: 13px;
+  color: var(--text);
+}
+
+.rangeWrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.range {
+  width: 180px;
+  accent-color: var(--accent);
+}
+
+.rangeValue {
+  min-width: 2em;
+  font-weight: 700;
+  color: var(--accent-strong);
+}

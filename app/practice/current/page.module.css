@@ -1,0 +1,120 @@
+/* ----- 프로젝트 안내 ----- */
+
+.callout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding: 20px 24px;
+  border-radius: var(--radius-lg);
+  background-color: var(--accent-soft);
+  border: 1px solid var(--border);
+}
+
+.calloutText {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.calloutTitle {
+  font-weight: 700;
+}
+
+.calloutDesc {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.calloutActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+/* ----- 학기 구분 머리말 ----- */
+
+.phaseHead {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.phaseLabel {
+  align-self: flex-start;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background-color: var(--accent-soft);
+  color: var(--accent-strong);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.phaseLabelAfter {
+  background-color: var(--point-soft);
+  color: var(--point-text);
+}
+
+.phaseTitle {
+  font-size: 26px;
+}
+
+.phaseDesc {
+  max-width: 680px;
+  color: var(--text-muted);
+}
+
+.inlineLink {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ----- 중간고사 경계선 ----- */
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  color: var(--text);
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 0;
+  border-top: 2px dashed var(--border-strong);
+}
+
+.dividerLabel {
+  padding: 6px 18px;
+  border: 2px solid var(--border-strong);
+  border-radius: 999px;
+  background-color: var(--surface);
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* ----- 중간고사 팀 프로젝트 ----- */
+
+.teamCallout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  margin-top: calc(var(--space-lg) * -1);
+  padding: 20px 24px;
+  border-radius: var(--radius-lg);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.teamPeriod {
+  margin-left: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-muted);
+}

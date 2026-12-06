@@ -1,0 +1,59 @@
+/* ----- 카드 ----- */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: var(--space-lg) var(--space-md);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+
+/* ----- 이니셜 ----- */
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  margin-bottom: var(--space-sm);
+  border-radius: 50%;
+  background-color: var(--accent-soft);
+  color: var(--accent-strong);
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.empty {
+  background-color: var(--surface-alt);
+  border: 1px dashed var(--border);
+  color: var(--text-muted);
+}
+
+/* ----- 글자 ----- */
+
+.name {
+  font-size: 18px;
+}
+
+.role {
+  font-size: 14px;
+  color: var(--text);
+}
+
+.placeholderText {
+  color: var(--text-muted);
+}
+
+/* ----- 링크 ----- */
+
+.links {
+  display: flex;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}

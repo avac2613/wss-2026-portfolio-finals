@@ -1,0 +1,114 @@
+/* ----- 카드 ----- */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+}
+
+/* ----- 액자 ----- */
+
+.frame {
+  padding: var(--space-md);
+  background-color: var(--surface-alt);
+  border-bottom: 1px solid var(--border);
+}
+
+.imageWrap {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.image {
+  object-fit: cover;
+  object-position: top;
+}
+
+.live {
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  overflow-x: auto;
+}
+
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--border);
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+/* ----- 캡션 ----- */
+
+.caption {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px var(--space-md) var(--space-md);
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.number {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: var(--radius-sm);
+  background-color: var(--point-soft);
+  color: var(--point-text);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.period {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.title {
+  font-size: 20px;
+}
+
+.titleLink {
+  color: var(--text);
+}
+
+.titleLink:hover {
+  color: var(--accent-strong);
+  text-decoration: none;
+}
+
+.summary {
+  font-size: 15px;
+  color: var(--text-muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: 6px;
+}

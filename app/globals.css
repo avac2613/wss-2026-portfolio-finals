@@ -1,0 +1,180 @@
+/* ----- 라이트 모드 색상 ----- */
+
+:root {
+  --bg: #fff9e8;
+  --surface: #ffffff;
+  --surface-alt: #fff3cc;
+
+  --accent: #ffc62e;
+  --accent-strong: #7a4b00;
+  --accent-soft: #ffeeb0;
+
+  --point: #ff7aa2;
+  --point-soft: #ffe2ec;
+  --point-text: #a3184c;
+
+  --text: #2a2210;
+  --text-muted: #5f5236;
+  --border: #ecd9a0;
+  --border-strong: #c9a54a;
+
+  --button-bg: #ffc62e;
+  --button-hover: #ffb300;
+  --button-text: #2a1f00;
+  --disabled-bg: #f1ecdc;
+  --disabled-text: #8a7f66;
+
+  --sidebar-bg: #ffd84d;
+  --sidebar-text: #2a2210;
+  --sidebar-muted: #4f3d00;
+  --sidebar-hover: rgba(255, 255, 255, 0.45);
+  --sidebar-active: #ffffff;
+  --sidebar-line: rgba(42, 34, 16, 0.18);
+
+  --shadow: 0 8px 24px rgba(122, 75, 0, 0.12);
+}
+
+/* ----- 다크 모드 색상 ----- */
+
+[data-theme="dark"] {
+  --bg: #14110a;
+  --surface: #211c10;
+  --surface-alt: #2b2414;
+
+  --accent: #ffcf4d;
+  --accent-strong: #ffd66b;
+  --accent-soft: #3d3213;
+
+  --point: #ff9db5;
+  --point-soft: #45283a;
+  --point-text: #ffb3c6;
+
+  --text: #fbf6e8;
+  --text-muted: #d8cdb0;
+  --border: #4d4330;
+  --border-strong: #8a7a50;
+
+  --button-bg: #ffcf4d;
+  --button-hover: #ffdd80;
+  --button-text: #241a00;
+  --disabled-bg: #2e2818;
+  --disabled-text: #8f846a;
+
+  --sidebar-bg: #1c180e;
+  --sidebar-text: #fbf6e8;
+  --sidebar-muted: #d8cdb0;
+  --sidebar-hover: rgba(255, 207, 77, 0.1);
+  --sidebar-active: #3d3213;
+  --sidebar-line: #4d4330;
+
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+/* ----- 공통 수치 ----- */
+
+:root {
+  --sidebar-width: 260px;
+  --sidebar-collapsed: 76px;
+  --content-max: 960px;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 32px;
+  --space-xl: 64px;
+
+  --font-body: var(--font-sans, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif);
+  --font-heading: var(--font-serif, "AppleMyungjo", "Batang", serif);
+}
+
+/* ----- 기본 스타일 ----- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.75;
+  word-break: keep-all;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--accent-strong);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+::selection {
+  background-color: var(--accent-soft);
+  color: var(--text);
+}
+
+/* ----- 접근성 ----- */
+
+:focus-visible {
+  outline: 2px solid var(--accent-strong);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

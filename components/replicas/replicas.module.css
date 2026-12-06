@@ -1,0 +1,352 @@
+/* ----- 좋아요 버튼 ----- */
+
+.likeStage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-lg) 0;
+}
+
+.likeButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 56px;
+  padding: 0 28px;
+  border-radius: 999px;
+  border: 2px solid var(--accent-strong);
+  background-color: var(--surface);
+  color: var(--accent-strong);
+  font-size: 20px;
+  font-weight: 700;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.likeButton:hover {
+  background-color: var(--accent-soft);
+}
+
+.likeButton:active {
+  transform: scale(0.95);
+}
+
+.liked {
+  background-color: var(--accent-soft);
+}
+
+.likeCount {
+  min-width: 1.5em;
+  text-align: center;
+  animation: pop 0.25s ease;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(1.4);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.resetButton {
+  border: none;
+  background: none;
+  color: var(--text-muted);
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+.resetButton:disabled {
+  visibility: hidden;
+}
+
+/* ----- 헤더: 브라우저 틀 ----- */
+
+.browser {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  background-color: var(--bg);
+}
+
+.browserBar {
+  display: flex;
+  gap: 6px;
+  padding: 10px 12px;
+  background-color: var(--surface-alt);
+  border-bottom: 1px solid var(--border);
+}
+
+.browserBar span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--border);
+}
+
+.viewport {
+  height: 280px;
+  overflow-y: auto;
+}
+
+/* ----- 헤더: 고정 헤더 ----- */
+
+.mockHeader {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm) var(--space-md);
+  padding: 12px 16px;
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+.mockNav {
+  display: flex;
+  gap: 4px;
+}
+
+.mockMenu {
+  padding: 4px 10px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.mockMenu:hover {
+  color: var(--text);
+}
+
+.mockMenuActive {
+  background-color: var(--accent-soft);
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+.authArea {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.userName {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.authButton {
+  height: 30px;
+  padding: 0 12px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* ----- 헤더: 예시 본문 ----- */
+
+.mockBody {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px 16px 32px;
+}
+
+.mockTitle {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.mockText {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.mockLine {
+  height: 12px;
+  border-radius: var(--radius-sm);
+  background-color: var(--surface-alt);
+}
+
+.mockHint {
+  margin-top: var(--space-sm);
+  font-size: 13px;
+  color: var(--accent-strong);
+}
+
+/* ----- 로그인 시도 제한 ----- */
+
+.rateStage {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--space-lg);
+}
+
+.rateForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.rateField {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.rateInput {
+  height: 38px;
+  padding: 0 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background-color: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.rateInput:focus {
+  border-color: var(--accent-strong);
+  outline: none;
+}
+
+.rateButton {
+  align-self: flex-start;
+  height: 38px;
+  padding: 0 18px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.rateStatus {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rateLabel {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.rateDots {
+  display: flex;
+  gap: 8px;
+}
+
+.rateDot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid var(--border-strong);
+}
+
+.rateDotUsed {
+  border-color: var(--accent-strong);
+  background-color: var(--accent-strong);
+}
+
+.rateMessage {
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  background-color: var(--point-soft);
+  color: var(--point-text);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.rateBlocked {
+  background-color: var(--accent-soft);
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+.rateLog {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.rateLogBlocked {
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+/* ----- 검색어 이스케이프 ----- */
+
+.regexStage {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.regexHint {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.regexCompare {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--space-md);
+}
+
+.regexPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+}
+
+.regexBefore {
+  background-color: var(--accent-soft);
+}
+
+.regexAfter {
+  background-color: var(--point-soft);
+}
+
+.regexTitle {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.regexCode {
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  background-color: var(--surface);
+  font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.regexResult {
+  font-size: 14px;
+}

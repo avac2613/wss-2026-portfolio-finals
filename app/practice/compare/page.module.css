@@ -1,0 +1,137 @@
+/* ----- 두 방식 ----- */
+
+.versions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.version {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 28px 24px;
+  border-radius: var(--radius-lg);
+}
+
+.accent {
+  background-color: var(--accent-soft);
+}
+
+.point {
+  background-color: var(--point-soft);
+}
+
+.period {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+.versionTitle {
+  font-size: 26px;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: var(--text-muted);
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: var(--space-sm);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  background-color: var(--surface);
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.stepNumber {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.versionLink {
+  margin-top: auto;
+  padding-top: var(--space-sm);
+}
+
+/* ----- 비교표 ----- */
+
+.tableWrap {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+}
+
+.table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  font-size: 15px;
+  background-color: var(--surface);
+}
+
+.table th,
+.table td {
+  padding: 14px 18px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border);
+}
+
+.table tbody tr:last-child th,
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table thead th {
+  background-color: var(--surface-alt);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.table thead th:nth-child(2) {
+  color: var(--point-text);
+}
+
+.table thead th:nth-child(3) {
+  color: var(--accent-strong);
+}
+
+.table tbody th {
+  width: 140px;
+  font-weight: 700;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+/* ----- 배운 점 ----- */
+
+.lesson {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  max-width: 720px;
+  padding-left: 20px;
+  border-left: 3px solid var(--accent-strong);
+  border-radius: 0;
+}
